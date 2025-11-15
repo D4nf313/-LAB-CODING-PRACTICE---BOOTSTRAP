@@ -1,0 +1,40 @@
+.navbar-brand img {
+  object-fit: cover;
+}
+
+.navbar-brand img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover; /* Mantiene buena proporción */
+  margin-left: 15px;
+}
+
+.title-nav {
+  color: white;
+  font-size: 1.5rem;
+}
+
+
+body {
+  background: #f3f3f3;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor {
+  max-width: 700px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.descripcion {
+  text-align:justify;
+  color: #555;
+  margin-bottom: 40px;
+}
